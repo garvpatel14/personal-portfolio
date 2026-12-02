@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: garv-patel-portfolio
+    runtime: static
+    staticPublishPath: .
