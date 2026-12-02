@@ -41,14 +41,8 @@ document.addEventListener('DOMContentLoaded', () => {
   })();
 
   document.querySelectorAll('a, button, .project-card, .skill-tag').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-      ring.style.width = '56px'; ring.style.height = '56px';
-      ring.style.borderColor = 'rgba(16,185,129,0.8)';
-    });
-    el.addEventListener('mouseleave', () => {
-      ring.style.width = '36px'; ring.style.height = '36px';
-      ring.style.borderColor = 'rgba(16,185,129,0.5)';
-    });
+    el.addEventListener('mouseenter', () => ring.classList.add('active'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('active'));
   });
 
   // ── Scroll Reveal ──────────────────────────────
@@ -133,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tags: ['AI', 'Python', 'PHP', 'MySQL'],
       github_url: 'https://github.com/Nilay-Patel-5/Agricare',
       live_url: null,
-      color_from: '#064e3b', color_to: '#065f46',
+      color_from: '#ecfdf5', color_to: '#a7f3d0',
       image_class: 'agricare-bg', type: 'group'
     },
     {
@@ -142,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tags: ['Python', 'Supabase', 'PostgreSQL', 'Geofencing'],
       github_url: 'https://github.com/garvpatel14/Vehicle-Rental',
       live_url: null,
-      color_from: '#1e3a8a', color_to: '#172554',
+      color_from: '#eff6ff', color_to: '#bfdbfe',
       image_class: 'vehicle-bg', type: 'solo'
     },
     {
@@ -151,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tags: ['PHP', 'PostgreSQL', 'Military Tech', 'RBAC'],
       github_url: 'https://github.com/garvpatel14/Cadet-Dossier-Management-System',
       live_url: null,
-      color_from: '#374151', color_to: '#111827',
+      color_from: '#f1f5f9', color_to: '#cbd5e1',
       image_class: 'cadet-bg', type: 'solo'
     }
   ];
